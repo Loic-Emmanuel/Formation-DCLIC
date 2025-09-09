@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compétences</title>
+    <link rel="stylesheet" href="style.css">
+    <!----Font awesome cdn  font icon css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+    <style>
+        /* Section compétences */
+        .skills-section {
+            padding: 60px 0;
+            background: #222222; /* fond sombre */
+            text-align: center;
+        }
+        .skills-section h2 {
+            font-size: 2rem;
+            color: #fff;
+            margin-bottom: 40px;
+        }
+        
+        /* Container des cartes */
+        .skills-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+        
+        /* Card */
+        .skill-card {
+            background: #2e2e2e;
+            border-radius: 15px;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+            padding: 30px;
+            width: 260px;
+            transition: all 0.3s ease;
+            text-align: center;
+            color: #fff;
+        }
+        .skill-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 20px rgba(0, 124, 237, 0.6);
+        }
+        
+        /* Icônes */
+        .skill-card i {
+            font-size: 60px;
+            margin-bottom: 15px;
+            transition: color 0.3s ease;
+        }
+        
+        /* Couleur par compétence */
+        .skill-card.html i { color: #e34c26; }
+        .skill-card.css i { color: #264de4; }
+        .skill-card.js i { color: #f7df1e; }
+        
+        /* Titres */
+        .skill-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+            color: #007ced; /* bleu de ton thème */
+        }
+        
+        /* Texte */
+        .skill-card p {
+            font-size: 0.95rem;
+            color: #ccc;
+        }
+        </style>
+</head>
+<body>
+     <div class="hero-header">
+        <div class="wrapper">
+            <header>
+                <div class="logo">
+                    <i class="fa-solid fa-l"></i>
+                    <div class="logo-text">Loïc Emmanuel</div>
+                </div>
+                <nav>
+                    <div class="togglebtn">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <ul class="navlinks">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="competence.html">Compétences</a></li>
+                        <li><a href="realisation.html">Réalisation</a></li>
+                         <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </header>
+
+            <!-- Section Compétences -->
+            <section class="skills-section">
+                <h2>Mes Compétences</h2>
+                <div class="skills-container">
+                    <div class="skill-card html">
+                        <i class="fa-brands fa-html5"></i>
+                        <h3>HTML</h3>
+                        <p>Structurer des pages web modernes avec sémantique et accessibilité.</p>
+                    </div>
+                    <div class="skill-card css">
+                        <i class="fa-brands fa-css3-alt"></i>
+                        <h3>CSS</h3>
+                        <p>Styliser les interfaces avec animations, flexbox et grid.</p>
+                    </div>
+                    <div class="skill-card js">
+                        <i class="fa-brands fa-js"></i>
+                        <h3>JavaScript</h3>
+                        <p>Rendre les pages interactives avec logique et DOM dynamique.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+     </div>
+
+     <!---typed js for typing text effect-->
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.10/typed.min.js"></script>
+     <script>
+        /** creating button click show hide navbar **/
+        var togglebtn=document.querySelector(".togglebtn");
+        var nav=document.querySelector(".navlinks");
+
+        togglebtn.addEventListener("click", function(){
+            this.classList.toggle("click");
+            nav.classList.toggle("open");
+        })
+
+        var typed=new Typed(".input",{
+            strings:["Frontend Developer","UX Designer","Web Developer"],
+            typeSpeed:70,
+            backSpeed:55,
+            loop:true
+        })
+     </script>
+</body>
+</html>
